@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <button onclick="myfunction(5,4)">run function</button>
+
+        <script>
+            //function with two parameter of with x was giving as 5 early on
+
+            function myfunction(x,y){
+                if (y===undefined){
+                    y=2;
+                }
+
+                document.write(x*y);
+            }
+        </script>
+    </body>
+</html>
